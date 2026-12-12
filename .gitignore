@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+data/
+models/
+mlruns/
+mlartifacts/
+*.db
+*.sqlite3
